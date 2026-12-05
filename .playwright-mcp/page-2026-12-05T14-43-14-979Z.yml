@@ -1,0 +1,400 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "West Leeds Roofing Home" [ref=e5] [cursor=pointer]:
+        - /url: "#hero"
+        - generic [ref=e12]:
+          - generic [ref=e13]: WEST LEEDS
+          - generic [ref=e14]: ROOFING
+      - navigation "Main navigation"
+      - generic [ref=e15]:
+        - button "Free Quote" [ref=e16] [cursor=pointer]
+        - button "Open navigation menu" [ref=e17] [cursor=pointer]
+  - main [ref=e20]:
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: TWO GENERATIONS IN LEEDS & WEST YORKSHIRE
+        - generic [ref=e25]:
+          - heading "ROOFING BUILT TO LAST IN LEEDS" [level=1] [ref=e26]:
+            - text: ROOFING BUILT TO
+            - generic [aria-hidden] [ref=e27]: ↳
+            - text: LAST IN LEEDS
+          - generic [ref=e28]:
+            - paragraph [ref=e29]: Qualified residential and commercial roofers serving Leeds for over 25 years. Free written quotations, zero hidden call-out fees, and all work 100% guaranteed.
+            - generic [ref=e30]:
+              - button "Get Free Quote" [ref=e31] [cursor=pointer]:
+                - text: Get Free Quote
+                - generic [aria-hidden] [ref=e32]: →
+              - link "24/7 ROOFING EMERGENCY 07391 144 964" [ref=e33] [cursor=pointer]:
+                - /url: tel:07391144964
+                - generic [ref=e37]:
+                  - generic [ref=e38]: 24/7 ROOFING EMERGENCY
+                  - generic [ref=e39]: 07391 144 964
+      - generic [ref=e40]:
+        - img "West Leeds Roofing specialists laying charcoal slate tiles and stepped lead flashing on a Yorkshire stone roof" [ref=e41]
+        - generic [ref=e42]:
+          - generic [ref=e43]: SLATE · TILE · GRP FLAT ROOFS · LEADWORK · 24/7 EMERGENCY CALL-OUTS
+          - generic [ref=e44]: 20 GAMBLE HILL, LEEDS LS13 4SY
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - heading "HONEST PRICING. TIDY SITE WORK." [level=2] [ref=e48]: HONEST PRICING.TIDY SITE WORK.
+        - generic [ref=e49]: ( TWO GENERATIONS OF CRAFT )
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - paragraph [ref=e57]: We have delivered residential and commercial roofing across Leeds for two generations, earning a reputation for dependable craftsmanship and unrivalled personal service.
+          - paragraph [ref=e58]: Whether you need urgent storm leak tracing, a GRP fibreglass flat roof, or a complete natural Welsh slate re-roof, our prices remain transparent—with zero hidden costs, no call-out fees, and free written quotations before any work begins.
+          - list [ref=e59]:
+            - listitem [ref=e60]: All workmanship 100% guaranteed & fully insured
+            - listitem [ref=e61]: Written itemised quotes with no call-out charges
+            - listitem [ref=e62]: No job too big or small—left clean and presentable
+          - generic [ref=e63]:
+            - button "Get Free Written Quote" [ref=e64] [cursor=pointer]:
+              - text: Get Free Written Quote
+              - generic [aria-hidden] [ref=e65]: →
+            - link "See Local Projects" [ref=e66] [cursor=pointer]:
+              - /url: "#projects"
+        - generic [ref=e68]:
+          - figure [ref=e69]:
+            - img "West Leeds Roofing branded vans, tile hoist, and crew working on a residential terrace re-roof in Leeds" [ref=e70]
+          - generic [ref=e71]:
+            - generic [ref=e72]: 25+
+            - paragraph [ref=e73]: Years Serving Homeowners & Businesses Across Leeds & West Yorkshire
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]: ( EXPLORE OUR SERVICES )
+        - paragraph [ref=e78]: Select a roofing discipline to inspect materials, scope, and guarantee details.
+        - tablist "Roofing services" [ref=e79]:
+          - tab "01 NEW ROOFS" [selected] [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: "01"
+            - generic [ref=e82]: NEW ROOFS
+          - tab "02 FLAT SYSTEMS" [ref=e83] [cursor=pointer]:
+            - generic [ref=e84]: "02"
+            - generic [ref=e85]: FLAT SYSTEMS
+          - tab "03 ROOF REPAIRS" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: "03"
+            - generic [ref=e88]: ROOF REPAIRS
+          - tab "04 LEAD & ROOFLINES" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]: "04"
+            - generic [ref=e91]: LEAD & ROOFLINES
+      - tabpanel [ref=e92]:
+        - heading "NEW ROOFS, RE-ROOFS & SKYLIGHTS" [level=3] [ref=e93]
+        - figure [ref=e94]:
+          - img "New breathable roofing membrane and treated timber battens installed on Broad Lane, Leeds LS13" [ref=e95]
+        - generic [ref=e96]:
+          - generic [ref=e97]: SLATE & TILE
+          - generic [ref=e98]: YORKSHIRE STONE
+          - generic [ref=e99]: VELUX SKYLIGHTS
+          - generic [ref=e100]: VENTILATION
+        - paragraph [ref=e101]: Complete roof strip and re-roofing tailored to Leeds terraces, semis, and commercial buildings. We install natural Welsh & Spanish slate, clay & concrete tiles, traditional Yorkshire stone/artstone roofs, breathable felt membranes, roof lights, ventilation systems, and Velux roof windows.
+        - generic [ref=e102]:
+          - button "Book Free Survey" [ref=e103] [cursor=pointer]:
+            - text: Book Free Survey
+            - generic [aria-hidden] [ref=e104]: →
+          - generic [ref=e105]: Covers residential & commercial · Also undertaking brickwork, extensions & general building work
+    - generic [ref=e106]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: ( LEEDS HOMEOWNER REVIEWS )
+          - generic [ref=e111]:
+            - img "Completed dry verge cap ends and anthracite tile roofline in Leeds" [ref=e112]
+            - generic [ref=e113]:
+              - generic [ref=e114]: 5.0 / 5.0 VERIFIED LOCAL FEEDBACK
+              - generic [ref=e115]: 01 / 05
+          - generic "Switch customer testimonial" [ref=e116]:
+            - button "Previous review" [ref=e117] [cursor=pointer]: ←
+            - button "Next review" [ref=e118] [cursor=pointer]: →
+            - generic [ref=e119]:
+              - button "Elizabeth" [ref=e120] [cursor=pointer]
+              - button "Joan" [ref=e121] [cursor=pointer]
+              - button "Arriceful" [ref=e122] [cursor=pointer]
+              - button "Hannah" [ref=e123] [cursor=pointer]
+              - button "Roger" [ref=e124] [cursor=pointer]
+        - generic [ref=e125]:
+          - heading "BUILT ON WORD OF MOUTH." [level=2] [ref=e126]: BUILT ON WORDOF MOUTH.
+          - blockquote [ref=e127]: “Excellent company and roofing team. They work very diligently, very knowledgeable and have stayed late to get jobs done. They have been really flexible with our build as a number of roofing stages, the final finish has been very clean and done very quickly to a high standard. No mess left behind. I’m very happy with the work and would recommend them.”
+          - generic [ref=e128]:
+            - strong [ref=e129]: ELIZABETH
+            - generic [ref=e130]: Multi-Stage Residential Build · Leeds
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]: 25+ YRS
+          - generic [ref=e135]: LEEDS EXPERIENCE
+        - generic [ref=e136]:
+          - generic [ref=e137]: £0
+          - generic [ref=e138]: CALL-OUT CHARGES
+        - generic [ref=e139]:
+          - generic [ref=e140]: 100%
+          - generic [ref=e141]: WORK GUARANTEED
+        - generic [ref=e142]:
+          - generic [ref=e143]: FREE
+          - generic [ref=e144]: WRITTEN QUOTATIONS
+        - generic [ref=e145]:
+          - generic [ref=e146]: 24/7
+          - generic [ref=e147]: STORM & LEAK CALL-OUT
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - heading "RECENT WORK ACROSS LEEDS" [level=2] [ref=e151]: RECENT WORKACROSS LEEDS
+          - generic [ref=e152]:
+            - generic [ref=e153]: ( COMPLETED PROJECTS )
+            - paragraph [ref=e154]: Every photograph below is real roofing work completed by our team across Leeds and West Yorkshire. Click any project to inspect specifications.
+            - button "Book Free Inspection" [ref=e155] [cursor=pointer]:
+              - text: Book Free Inspection
+              - generic [aria-hidden] [ref=e156]: →
+        - generic [ref=e157]:
+          - article [ref=e158] [cursor=pointer]:
+            - figure [ref=e159]:
+              - img "New charcoal slate-style tile roof on detached Yorkshire stone home at Wigton Chase, Leeds" [ref=e160]
+            - generic [ref=e161]:
+              - heading "WIGTON CHASE NEW ROOF" [level=3] [ref=e162]
+              - generic [ref=e163]: (LS17 · 2025)
+          - article [ref=e164] [cursor=pointer]:
+            - figure [ref=e165]:
+              - img "Full terrace roof strip and replacement with tile hoist and West Leeds Roofing fleet in Horsforth" [ref=e166]
+            - generic [ref=e167]:
+              - heading "HORSFORTH TERRACE RE-ROOF" [level=3] [ref=e168]
+              - generic [ref=e169]: (LS18 · 2024)
+          - article [ref=e170] [cursor=pointer]:
+            - figure [ref=e171]:
+              - img "Natural slate roof installation with Velux window and stepped lead chimney flashing in Headingley" [ref=e172]
+            - generic [ref=e173]:
+              - heading "HEADINGLEY SLATE & VELUX" [level=3] [ref=e174]
+              - generic [ref=e175]: (LS6 · 2024)
+          - article [ref=e176] [cursor=pointer]:
+            - figure [ref=e177]:
+              - img "Traditional Yorkshire stone slate roof restoration and stone chimney repointing" [ref=e178]
+            - generic [ref=e179]:
+              - heading "YORKSHIRE STONE & CHIMNEYS" [level=3] [ref=e180]
+              - generic [ref=e181]: (WEST YORKS · 2025)
+          - article [ref=e182] [cursor=pointer]:
+            - figure [ref=e183]:
+              - img "Commercial built-up flat roof installation overlooking Leeds skyline" [ref=e184]
+            - generic [ref=e185]:
+              - heading "COMMERCIAL FLAT ROOF REFELT" [level=3] [ref=e186]
+              - generic [ref=e187]: (LEEDS · 2024)
+          - article [ref=e188] [cursor=pointer]:
+            - figure [ref=e189]:
+              - img "Christ Church Leeds LS12 smooth dark roof tiles, chimney flashing and skylight" [ref=e190]
+            - generic [ref=e191]:
+              - heading "CHRIST CHURCH TILE & LEADWORK" [level=3] [ref=e192]
+              - generic [ref=e193]: (LS12 · 2024)
+      - generic "Areas covered in Leeds and West Yorkshire" [ref=e194]:
+        - generic [ref=e195]:
+          - generic [ref=e196]: ALWOODLEY
+          - generic [ref=e197]: •
+          - generic [ref=e198]: ARMLEY
+          - generic [ref=e199]: •
+          - generic [ref=e200]: BRAMHOPE
+          - generic [ref=e201]: •
+          - generic [ref=e202]: BRAMLEY
+          - generic [ref=e203]: •
+          - generic [ref=e204]: CALVERLEY
+          - generic [ref=e205]: •
+          - generic [ref=e206]: CHAPEL ALLERTON
+          - generic [ref=e207]: •
+          - generic [ref=e208]: FARNLEY
+          - generic [ref=e209]: •
+          - generic [ref=e210]: FARSLEY
+          - generic [ref=e211]: •
+          - generic [ref=e212]: HEADINGLEY
+          - generic [ref=e213]: •
+          - generic [ref=e214]: HORSFORTH
+          - generic [ref=e215]: •
+          - generic [ref=e216]: KIRKSTALL
+          - generic [ref=e217]: •
+          - generic [ref=e218]: MEANWOOD
+          - generic [ref=e219]: •
+          - generic [ref=e220]: OTLEY
+          - generic [ref=e221]: •
+          - generic [ref=e222]: PUDSEY
+          - generic [ref=e223]: •
+          - generic [ref=e224]: ROUNDHAY
+          - generic [ref=e225]: •
+          - generic [ref=e226]: STANNINGLEY
+          - generic [ref=e227]: •
+          - generic [ref=e228]: WORTLEY
+          - generic [ref=e229]: •
+          - generic [aria-hidden] [ref=e230]: ALWOODLEY
+          - generic [aria-hidden] [ref=e231]: •
+          - generic [aria-hidden] [ref=e232]: ARMLEY
+          - generic [aria-hidden] [ref=e233]: •
+          - generic [aria-hidden] [ref=e234]: BRAMHOPE
+          - generic [aria-hidden] [ref=e235]: •
+          - generic [aria-hidden] [ref=e236]: BRAMLEY
+          - generic [aria-hidden] [ref=e237]: •
+          - generic [aria-hidden] [ref=e238]: CALVERLEY
+          - generic [aria-hidden] [ref=e239]: •
+          - generic [aria-hidden] [ref=e240]: CHAPEL ALLERTON
+          - generic [aria-hidden] [ref=e241]: •
+          - generic [aria-hidden] [ref=e242]: FARNLEY
+          - generic [aria-hidden] [ref=e243]: •
+          - generic [aria-hidden] [ref=e244]: FARSLEY
+          - generic [aria-hidden] [ref=e245]: •
+          - generic [aria-hidden] [ref=e246]: HEADINGLEY
+          - generic [aria-hidden] [ref=e247]: •
+          - generic [aria-hidden] [ref=e248]: HORSFORTH
+          - generic [aria-hidden] [ref=e249]: •
+          - generic [aria-hidden] [ref=e250]: KIRKSTALL
+          - generic [aria-hidden] [ref=e251]: •
+          - generic [aria-hidden] [ref=e252]: MEANWOOD
+          - generic [aria-hidden] [ref=e253]: •
+          - generic [aria-hidden] [ref=e254]: OTLEY
+          - generic [aria-hidden] [ref=e255]: •
+          - generic [aria-hidden] [ref=e256]: PUDSEY
+          - generic [aria-hidden] [ref=e257]: •
+          - generic [aria-hidden] [ref=e258]: ROUNDHAY
+          - generic [aria-hidden] [ref=e259]: •
+          - generic [aria-hidden] [ref=e260]: STANNINGLEY
+          - generic [aria-hidden] [ref=e261]: •
+          - generic [aria-hidden] [ref=e262]: WORTLEY
+          - generic [aria-hidden] [ref=e263]: •
+    - generic [ref=e265]:
+      - generic [ref=e266]:
+        - generic [ref=e267]: ( COMMON ROOFING QUESTIONS )
+        - generic [ref=e268]:
+          - figure [ref=e269]:
+            - img "Hand-dressed Code 4 stepped lead flashing against brickwork chimney and roof tiles" [ref=e270]
+          - generic [ref=e271]:
+            - generic [ref=e272]: STORM DAMAGE OR LEAK?
+            - paragraph [ref=e273]: Same-day emergency call-outs across West Leeds with zero call-out fee.
+            - link "Call 07391 144 964 →" [ref=e274] [cursor=pointer]:
+              - /url: tel:07391144964
+      - generic [ref=e275]:
+        - heading "FREQUENTLY ASKED" [level=2] [ref=e276]: FREQUENTLYASKED
+        - generic [ref=e277]:
+          - generic [ref=e278]:
+            - button "Do you provide free written quotations with no call-out fees?" [expanded] [ref=e279] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e281]: −
+            - paragraph [ref=e283]: Yes. Bradley or one of our senior roofers will inspect your roof, explain the exact issue clearly, and provide a free, itemised written quotation with zero hidden costs or call-out charges.
+          - button "What types of pitched and flat roofs do you install or repair?" [ref=e285] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e287]: +
+          - button "Is your roofing work guaranteed and insured?" [ref=e289] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e291]: +
+          - button "How fast can you attend an emergency roof leak in Leeds?" [ref=e293] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e295]: +
+          - button "Do you take on small repairs like ridge repointing or gutter leaks?" [ref=e297] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e299]: +
+          - button "Which parts of Leeds and West Yorkshire do you cover?" [ref=e301] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e303]: +
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - heading "ROOFING GUIDES" [level=2] [ref=e307]
+        - generic [ref=e308]: ( HOMEOWNER ADVICE )
+      - generic [ref=e309]:
+        - article [ref=e310]:
+          - figure [ref=e311]:
+            - img "Freshly tiled pitched extension roof with lead flashing" [ref=e312]
+          - generic [ref=e313]:
+            - generic [ref=e314]: MAINTENANCE
+            - heading "Why Seasonal Roof Maintenance Saves Thousands" [level=3] [ref=e315]
+            - paragraph [ref=e316]: Preventing minor slipped tiles, mossy valleys, and cracked ridge mortar before winter storms turn into costly ceiling leaks.
+            - button "Read guide" [ref=e317] [cursor=pointer]:
+              - text: Read guide
+              - generic [aria-hidden] [ref=e318]: →
+        - article [ref=e319]:
+          - figure [ref=e320]:
+            - img "Seamless flat roof installation in West Yorkshire" [ref=e321]
+          - generic [ref=e322]:
+            - generic [ref=e323]: FLAT ROOFS
+            - heading "GRP Fibreglass vs EPDM vs Built-Up Felt" [level=3] [ref=e324]
+            - paragraph [ref=e325]: Choosing the right flat roof system for garages, extensions, and commercial properties in West Yorkshire weather.
+            - button "Read guide" [ref=e326] [cursor=pointer]:
+              - text: Read guide
+              - generic [aria-hidden] [ref=e327]: →
+        - article [ref=e328]:
+          - figure [ref=e329]:
+            - img "Natural slate roof and stepped chimney leadwork in Headingley" [ref=e330]
+          - generic [ref=e331]:
+            - generic [ref=e332]: ADVICE
+            - heading "How to Choose an Honest Leeds Roofing Firm" [level=3] [ref=e333]
+            - paragraph [ref=e334]: "What to check before accepting a roof quote: written itemisation, liability cover, real local jobs, and zero upfront pressure."
+            - button "Read guide" [ref=e335] [cursor=pointer]:
+              - text: Read guide
+              - generic [aria-hidden] [ref=e336]: →
+  - contentinfo [ref=e337]:
+    - generic [ref=e343]:
+      - generic [ref=e344]:
+        - paragraph [ref=e345]: ( FREE WRITTEN QUOTATIONS )
+        - heading "LET’S PROTECT YOUR ROOF TOGETHER" [level=2] [ref=e346]
+        - generic [ref=e347]:
+          - button "Request Free Quote" [ref=e348] [cursor=pointer]:
+            - text: Request Free Quote
+            - generic [aria-hidden] [ref=e349]: →
+          - link "Call 07391 144 964" [ref=e350] [cursor=pointer]:
+            - /url: tel:07391144964
+            - text: Call 07391 144 964
+            - generic [aria-hidden] [ref=e351]: →
+      - generic [ref=e352]:
+        - generic [ref=e353]:
+          - link "WEST LEEDS ROOFING" [ref=e354] [cursor=pointer]:
+            - /url: "#hero"
+            - generic [ref=e361]:
+              - generic [ref=e362]: WEST LEEDS
+              - generic [ref=e363]: ROOFING
+          - paragraph [ref=e364]: Two-generation family roofers serving Leeds & West Yorkshire for over 25 years. Honest advice, spotless finishes, and 100% guaranteed work.
+          - generic [ref=e365]:
+            - generic [ref=e366]: Phone number or email for a free callback
+            - generic [ref=e367]:
+              - textbox "Phone number or email for a free callback" [ref=e368]:
+                - /placeholder: Enter phone or email for callback
+              - button "Request callback" [ref=e369] [cursor=pointer]: →
+            - paragraph [ref=e370]
+        - generic [ref=e371]:
+          - heading "Services" [level=3] [ref=e372]
+          - list [ref=e373]:
+            - listitem [ref=e374]:
+              - link "New Roofs & Re-roofing" [ref=e375] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e376]:
+              - link "GRP & Flat Roofing" [ref=e377] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e378]:
+              - link "24/7 Emergency Repairs" [ref=e379] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e380]:
+              - link "Leadwork & Chimneys" [ref=e381] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e382]:
+              - link "Fascias, Soffits & Gutters" [ref=e383] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e384]:
+              - link "Moss Removal & Cleaning" [ref=e385] [cursor=pointer]:
+                - /url: "#services"
+        - generic [ref=e386]:
+          - heading "Company" [level=3] [ref=e387]
+          - list [ref=e388]:
+            - listitem [ref=e389]:
+              - link "Why Choose Us" [ref=e390] [cursor=pointer]:
+                - /url: "#why-us"
+            - listitem [ref=e391]:
+              - link "Recent Projects" [ref=e392] [cursor=pointer]:
+                - /url: "#projects"
+            - listitem [ref=e393]:
+              - link "Verified Reviews" [ref=e394] [cursor=pointer]:
+                - /url: "#reviews"
+            - listitem [ref=e395]:
+              - link "Common Questions" [ref=e396] [cursor=pointer]:
+                - /url: "#faq"
+            - listitem [ref=e397]:
+              - link "Homeowner Guides" [ref=e398] [cursor=pointer]:
+                - /url: "#guides"
+            - listitem [ref=e399]:
+              - link "Free Written Quotes" [ref=e400] [cursor=pointer]:
+                - /url: "#quote"
+        - generic [ref=e401]:
+          - heading "Leeds Office" [level=3] [ref=e402]
+          - list [ref=e403]:
+            - listitem [ref=e404]: 20 Gamble Hill, Leeds, LS13 4SY
+            - listitem [ref=e405]:
+              - link "07391 144 964" [ref=e406] [cursor=pointer]:
+                - /url: tel:07391144964
+              - text: (24/7 Emergency)
+            - listitem [ref=e407]:
+              - link "info@westleedsroofing.co.uk" [ref=e408] [cursor=pointer]:
+                - /url: mailto:info@westleedsroofing.co.uk
+            - listitem [ref=e409]: Serving Armley, Bramley & Pudsey
+            - listitem [ref=e410]: Horsforth, Headingley & Alwoodley
+            - listitem [ref=e411]: Otley, Farsley, Roundhay & Wortley
+      - paragraph [ref=e413]: © 2026 West Leeds Roofing. All rights reserved. · Residential & Commercial Roofers across West Yorkshire.
