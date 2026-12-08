@@ -1,22 +1,26 @@
 /* ==========================================================================
-   West Leeds Roofing — Architectural Swiss-Electric Redesign
-   Strict 0px Geometry · Figtree & Inter · Canary / Obsidian / Ice-Slate
+   West Leeds Roofing — Architectural Redesign (Logo-Matched Color Scheme)
+   Palette extracted from West Leeds Roofing Logo:
+   Cerulean Blue (#008fb9 / #00769c / #38c2eb) + Charcoal Slate (#353d4a / #1b222b)
+   Strict 0px Geometry · Figtree & Inter
    ========================================================================== */
 
 :root {
-  --bg-light: #f3f6fc;
+  --bg-light: #f2f7fa;
   --bg-white: #ffffff;
-  --bg-dark: #03070d;
-  --bg-dark-input: #1b1f29;
-  --yellow-hero: #fef101;
-  --yellow-accent: #fcec42;
-  --ink-dark: #03070d;
-  --ink-deep: #0b091b;
-  --ink-muted: #3c4352;
+  --bg-slate: #353d4a;
+  --bg-dark: #1b222b;
+  --bg-dark-input: #252e3a;
+  --brand-blue: #008fb9;
+  --brand-blue-deep: #00769c;
+  --brand-blue-bright: #38c2eb;
+  --ink-dark: #1b222b;
+  --ink-slate: #353d4a;
+  --ink-muted: #4a5464;
   --ink-light: #ffffff;
-  --ink-light-muted: #b8c0cf;
-  --rule-light: rgba(147, 153, 165, 0.28);
-  --rule-dark: rgba(243, 246, 252, 0.14);
+  --ink-light-muted: #c2ccd9;
+  --rule-light: rgba(53, 61, 74, 0.16);
+  --rule-dark: rgba(242, 247, 250, 0.14);
   --font-display: 'Figtree', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
@@ -34,6 +38,11 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+}
+
+section[id],
+footer[id] {
+  scroll-margin-top: 96px;
 }
 
 body {
@@ -87,8 +96,8 @@ button {
   top: -100px;
   left: 16px;
   z-index: 2000;
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
   font-family: var(--font-display);
   font-weight: 700;
   padding: 12px 20px;
@@ -136,11 +145,11 @@ button {
   line-height: 1.4;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--ink-dark);
+  color: var(--brand-blue-deep);
 }
 
 .eyebrow-yellow {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .eyebrow-dark {
@@ -181,16 +190,17 @@ button {
 }
 
 .btn-black-solid:hover {
-  background: #141a24;
+  background: var(--bg-slate);
 }
 
 .btn-yellow-solid {
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
+  border-color: var(--brand-blue);
 }
 
 .btn-yellow-solid:hover {
-  background: var(--yellow-hero);
+  background: var(--brand-blue);
 }
 
 .btn-white-outline {
@@ -218,17 +228,17 @@ button {
 }
 
 .btn-header-outline {
-  background: transparent;
+  background: var(--bg-slate);
   color: var(--ink-light);
-  border: 1px solid var(--bg-light);
+  border: 1px solid var(--bg-slate);
   padding: 13px 22px;
   font-size: 0.9375rem;
 }
 
 .btn-header-outline:hover {
-  background: var(--yellow-accent);
-  border-color: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  border-color: var(--brand-blue-deep);
+  color: var(--ink-light);
 }
 
 .btn-block {
@@ -236,7 +246,7 @@ button {
 }
 
 /* ==========================================================================
-   Header (96px Solid #03070d)
+   Header (96px Crisp White for Full-Color Transparent Logo)
    ========================================================================== */
 
 .site-header {
@@ -244,8 +254,8 @@ button {
   top: 0;
   z-index: 900;
   height: 96px;
-  background: var(--bg-dark);
-  border-bottom: 1px solid var(--rule-dark);
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--rule-light);
   display: flex;
   align-items: center;
 }
@@ -260,35 +270,13 @@ button {
 .brand-lockup {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   flex-shrink: 0;
 }
 
-.brand-mark {
-  display: inline-flex;
-  line-height: 0;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.05;
-}
-
-.brand-name {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: 0.04em;
-  color: var(--ink-light);
-}
-
-.brand-sub {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
-  color: var(--yellow-accent);
+.brand-logo-img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
 }
 
 .nav-list {
@@ -302,7 +290,7 @@ button {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1rem;
-  color: var(--bg-light);
+  color: var(--ink-slate);
   position: relative;
   padding-block: 6px;
   transition: color 0.2s ease;
@@ -315,7 +303,7 @@ button {
   right: 0;
   bottom: 0;
   height: 2px;
-  background: var(--yellow-accent);
+  background: var(--brand-blue);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.25s var(--ease-editorial);
@@ -323,7 +311,7 @@ button {
 
 .nav-link:hover,
 .nav-link.is-active {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-deep);
 }
 
 .nav-link.is-active::after,
@@ -342,14 +330,14 @@ button {
   align-items: center;
   gap: 8px;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.95rem;
-  color: var(--yellow-accent);
-  transition: opacity 0.2s ease;
+  color: var(--brand-blue-deep);
+  transition: color 0.2s ease;
 }
 
 .header-phone:hover {
-  opacity: 0.85;
+  color: var(--ink-dark);
 }
 
 .menu-toggle {
@@ -360,7 +348,7 @@ button {
   width: 44px;
   height: 44px;
   background: transparent;
-  border: 1px solid rgba(243, 246, 252, 0.25);
+  border: 1px solid var(--rule-light);
   padding: 0 10px;
 }
 
@@ -368,7 +356,7 @@ button {
   display: block;
   width: 100%;
   height: 2px;
-  background: var(--ink-light);
+  background: var(--ink-dark);
 }
 
 /* Mobile Drawer */
@@ -376,7 +364,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 1200;
-  background: rgba(3, 7, 13, 0.72);
+  background: rgba(27, 34, 43, 0.72);
   display: flex;
   justify-content: flex-end;
 }
@@ -435,7 +423,7 @@ button {
 }
 
 .mobile-nav-link:hover {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
   padding-left: 8px;
 }
 
@@ -454,17 +442,20 @@ button {
 }
 
 /* ==========================================================================
-   Band 1: Dual-Tier Yellow + Full-Bleed Photo Hero
+   Band 1: Dual-Tier Cerulean Blue + Full-Bleed Photo Hero
    ========================================================================== */
 
 .hero-band {
-  background: var(--yellow-hero);
+  background: var(--brand-blue-deep);
 }
 
 .hero-yellow-tier {
   position: relative;
   overflow: hidden;
   padding: 72px 0 68px;
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
+  border-top: 4px solid var(--brand-blue);
 }
 
 .hero-curves {
@@ -486,7 +477,7 @@ button {
   font-size: 0.9375rem;
   letter-spacing: 0.34em;
   text-transform: uppercase;
-  color: var(--ink-dark);
+  color: var(--ink-light);
   margin-bottom: 28px;
 }
 
@@ -495,6 +486,10 @@ button {
   grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.78fr);
   gap: 48px;
   align-items: end;
+}
+
+.hero-h1 {
+  color: var(--ink-light);
 }
 
 .inline-arrow {
@@ -514,7 +509,7 @@ button {
 .hero-lead {
   font-size: 1.0625rem;
   line-height: 1.65;
-  color: var(--ink-deep);
+  color: rgba(255, 255, 255, 0.94);
 }
 
 .hero-cta-cluster {
@@ -522,6 +517,11 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 20px;
+}
+
+.hero-band .btn-black-solid:hover {
+  background: var(--bg-white);
+  color: var(--ink-dark);
 }
 
 .hero-emergency-trigger {
@@ -539,8 +539,8 @@ button {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: var(--bg-dark);
-  color: var(--yellow-accent);
+  background: var(--bg-white);
+  color: var(--brand-blue-deep);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -558,14 +558,14 @@ button {
   font-weight: 700;
   font-size: 0.72rem;
   letter-spacing: 0.08em;
-  color: var(--ink-deep);
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .emergency-num {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.15rem;
-  color: var(--ink-dark);
+  color: var(--ink-light);
 }
 
 .hero-photo-tier {
@@ -592,17 +592,18 @@ button {
   justify-content: space-between;
   gap: 16px;
   padding: 14px 28px;
-  background: rgba(3, 7, 13, 0.84);
+  background: rgba(27, 34, 43, 0.9);
   color: var(--bg-light);
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  border-top: 2px solid var(--brand-blue);
 }
 
 /* ==========================================================================
-   Band 2: Heritage Statement + Overlapping 25+ Yellow Stat Split (#f3f6fc)
+   Band 2: Heritage Statement + Overlapping 25+ Cerulean Stat Split (#f2f7fa)
    ========================================================================== */
 
 .heritage-band {
@@ -634,7 +635,7 @@ button {
   font-weight: 500;
   font-size: 1.25rem;
   line-height: 1.55;
-  color: var(--ink-deep);
+  color: var(--ink-dark);
   margin-bottom: 16px;
 }
 
@@ -658,7 +659,7 @@ button {
   padding-left: 22px;
   font-family: var(--font-display);
   font-weight: 600;
-  color: var(--ink-dark);
+  color: var(--ink-slate);
 }
 
 .heritage-checklist li::before {
@@ -668,8 +669,8 @@ button {
   top: 9px;
   width: 9px;
   height: 9px;
-  background: var(--bg-dark);
-  outline: 3px solid var(--yellow-accent);
+  background: var(--bg-slate);
+  outline: 3px solid var(--brand-blue);
 }
 
 .heritage-actions {
@@ -701,8 +702,9 @@ button {
   left: 0;
   bottom: 0;
   width: min(320px, 82%);
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  border-top: 4px solid var(--brand-blue);
+  color: var(--ink-light);
   padding: 28px 30px;
 }
 
@@ -723,7 +725,7 @@ button {
 }
 
 /* ==========================================================================
-   Band 3: Interactive Dark Split Service Showcase (#03070d)
+   Band 3: Interactive Dark Slate Split Service Showcase (#1b222b)
    ========================================================================== */
 
 .services-band {
@@ -757,7 +759,7 @@ button {
   background: transparent;
   border: 0;
   border-bottom: 1px solid var(--rule-dark);
-  color: rgba(243, 246, 252, 0.56);
+  color: rgba(242, 247, 250, 0.56);
   padding: 26px 8px;
   display: flex;
   align-items: baseline;
@@ -791,11 +793,11 @@ button {
 
 .service-tab.is-active .tab-index,
 .service-tab:hover .tab-index {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .service-tab.is-active .tab-hl {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .services-detail-col {
@@ -822,7 +824,7 @@ button {
 .service-detail-photo {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #0d131d;
+  background: var(--bg-slate);
   border: 1px solid var(--rule-dark);
 }
 
@@ -839,7 +841,7 @@ button {
 }
 
 .outline-chip {
-  border: 1px solid rgba(243, 246, 252, 0.35);
+  border: 1px solid rgba(56, 194, 235, 0.45);
   color: var(--bg-light);
   padding: 7px 14px;
   font-family: var(--font-display);
@@ -865,13 +867,13 @@ button {
 
 .service-guarantee-note {
   font-size: 0.875rem;
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
   font-family: var(--font-display);
   font-weight: 500;
 }
 
 /* ==========================================================================
-   Band 4: Editorial Testimonials + Bordered Trust Strip (#f3f6fc)
+   Band 4: Editorial Testimonials + Bordered Trust Strip (#f2f7fa)
    ========================================================================== */
 
 .reviews-band {
@@ -913,11 +915,12 @@ button {
   font-weight: 700;
   font-size: 0.8rem;
   letter-spacing: 0.06em;
+  color: var(--ink-slate);
 }
 
 .review-count {
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
   padding: 4px 10px;
 }
 
@@ -935,12 +938,12 @@ button {
   color: var(--ink-light);
   border: 1px solid var(--bg-dark);
   font-size: 1.15rem;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .square-nav-btn:hover {
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  border-color: var(--brand-blue-deep);
 }
 
 .review-pills {
@@ -950,22 +953,22 @@ button {
 }
 
 .review-author-btn {
-  background: transparent;
+  background: var(--bg-white);
   border: 1px solid var(--rule-light);
   padding: 10px 14px;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.82rem;
   text-transform: uppercase;
-  color: var(--ink-muted);
+  color: var(--ink-slate);
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .review-author-btn.is-active,
 .review-author-btn:hover {
-  background: var(--bg-dark);
-  border-color: var(--bg-dark);
-  color: var(--yellow-accent);
+  background: var(--brand-blue-deep);
+  border-color: var(--brand-blue-deep);
+  color: var(--ink-light);
 }
 
 .reviews-right {
@@ -979,8 +982,8 @@ button {
   font-weight: 500;
   font-size: clamp(1.25rem, 2vw, 1.65rem);
   line-height: 1.5;
-  color: var(--ink-deep);
-  border-left: 4px solid var(--yellow-accent);
+  color: var(--ink-dark);
+  border-left: 4px solid var(--brand-blue);
   padding-left: 24px;
   transition: opacity 0.24s ease;
 }
@@ -1000,6 +1003,7 @@ button {
   font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: 0.04em;
+  color: var(--ink-slate);
 }
 
 .review-attribution span {
@@ -1010,7 +1014,7 @@ button {
 .trust-strip {
   border-top: 1px solid var(--rule-light);
   border-bottom: 1px solid var(--rule-light);
-  background: var(--bg-light);
+  background: var(--bg-white);
 }
 
 .trust-strip-grid {
@@ -1035,7 +1039,7 @@ button {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.55rem;
-  color: var(--ink-dark);
+  color: var(--brand-blue-deep);
 }
 
 .trust-label {
@@ -1043,11 +1047,11 @@ button {
   font-weight: 600;
   font-size: 0.78rem;
   letter-spacing: 0.07em;
-  color: var(--ink-muted);
+  color: var(--ink-slate);
 }
 
 /* ==========================================================================
-   Band 5: Dark 2x3 Projects Showcase + Yellow Areas Ticker (#03070d)
+   Band 5: Dark 2x3 Projects Showcase + Cerulean Areas Ticker (#1b222b)
    ========================================================================== */
 
 .projects-band {
@@ -1090,7 +1094,7 @@ button {
 .project-media {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #0d131d;
+  background: var(--bg-slate);
   border: 1px solid var(--rule-dark);
 }
 
@@ -1107,7 +1111,7 @@ button {
 }
 
 .project-card:focus-visible .project-media {
-  border-color: var(--yellow-accent);
+  border-color: var(--brand-blue-bright);
 }
 
 .project-meta {
@@ -1130,7 +1134,7 @@ button {
 }
 
 .project-card:hover .project-title {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .project-tag {
@@ -1141,13 +1145,13 @@ button {
   white-space: nowrap;
 }
 
-/* Yellow Marquee Ticker */
+/* Cerulean Marquee Ticker */
 .areas-ticker {
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
   overflow: hidden;
   padding: 20px 0;
-  border-top: 1px solid var(--ink-dark);
+  border-top: 2px solid var(--brand-blue);
 }
 
 .areas-track {
@@ -1169,6 +1173,7 @@ button {
 
 .areas-track .dot {
   font-size: 1.35rem;
+  opacity: 0.75;
 }
 
 @keyframes wlr-marquee {
@@ -1181,7 +1186,7 @@ button {
 }
 
 /* ==========================================================================
-   Band 6: FAQ Split (#f3f6fc)
+   Band 6: FAQ Split (#f2f7fa)
    ========================================================================== */
 
 .faq-band {
@@ -1220,12 +1225,13 @@ button {
 }
 
 .faq-callout-box {
-  background: var(--bg-dark);
+  background: var(--bg-slate);
   color: var(--ink-light);
   padding: 26px;
   display: flex;
   flex-direction: column;
   gap: 8px;
+  border-top: 4px solid var(--brand-blue);
 }
 
 .faq-callout-tag {
@@ -1233,7 +1239,7 @@ button {
   font-weight: 700;
   font-size: 0.78rem;
   letter-spacing: 0.08em;
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .faq-callout-box p {
@@ -1250,7 +1256,7 @@ button {
 }
 
 .faq-callout-tel:hover {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .faq-right .section-h2 {
@@ -1283,7 +1289,7 @@ button {
 }
 
 .faq-trigger:hover {
-  color: #2b3545;
+  color: var(--brand-blue-deep);
 }
 
 .faq-icon {
@@ -1292,6 +1298,7 @@ button {
   flex-shrink: 0;
   width: 24px;
   text-align: center;
+  color: var(--brand-blue-deep);
 }
 
 .faq-panel {
@@ -1301,7 +1308,7 @@ button {
 }
 
 /* ==========================================================================
-   Band 7: ROOFING GUIDES 3-Column Cards (#f3f6fc)
+   Band 7: ROOFING GUIDES 3-Column Cards (#f2f7fa)
    ========================================================================== */
 
 .guides-band {
@@ -1330,7 +1337,7 @@ button {
 .guide-media {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: var(--bg-dark);
+  background: var(--bg-slate);
 }
 
 .guide-media img {
@@ -1354,7 +1361,7 @@ button {
 }
 
 .guide-badge {
-  background: var(--bg-dark);
+  background: var(--bg-slate);
   color: var(--ink-light);
   font-family: var(--font-display);
   font-weight: 600;
@@ -1385,19 +1392,20 @@ button {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--ink-dark);
+  color: var(--brand-blue-deep);
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  border-bottom: 1px solid var(--ink-dark);
+  border-bottom: 1px solid var(--brand-blue-deep);
 }
 
 .guide-link:hover {
-  opacity: 0.72;
+  color: var(--ink-dark);
+  border-bottom-color: var(--ink-dark);
 }
 
 /* ==========================================================================
-   Band 8: Multi-Rule #03070d Architectural Footer
+   Band 8: Multi-Rule #1b222b Architectural Slate Footer
    ========================================================================== */
 
 .site-footer {
@@ -1462,6 +1470,13 @@ button {
   padding-right: 0;
 }
 
+.footer-logo-plate {
+  display: inline-block;
+  background: var(--bg-white);
+  padding: 12px 16px;
+  border-left: 4px solid var(--brand-blue);
+}
+
 .footer-bio {
   margin: 22px 0 26px;
   color: var(--ink-light-muted);
@@ -1486,13 +1501,13 @@ button {
 }
 
 .callback-input-group input::placeholder {
-  color: #8f98a9;
+  color: #9ba8b8;
 }
 
 .callback-send-btn {
   width: 54px;
-  background: var(--yellow-accent);
-  color: var(--ink-dark);
+  background: var(--brand-blue-deep);
+  color: var(--ink-light);
   border: 0;
   font-size: 1.25rem;
   font-weight: 700;
@@ -1501,13 +1516,13 @@ button {
 }
 
 .callback-send-btn:hover {
-  background: var(--yellow-hero);
+  background: var(--brand-blue);
 }
 
 .callback-status {
   margin-top: 10px;
   font-size: 0.875rem;
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
   min-height: 20px;
 }
 
@@ -1537,7 +1552,7 @@ button {
 
 .footer-links a:hover,
 .footer-contact-list a:hover {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
 }
 
 .footer-bottom {
@@ -1548,7 +1563,7 @@ button {
 }
 
 .footer-brand-hl {
-  color: var(--yellow-accent);
+  color: var(--brand-blue-bright);
   font-weight: 600;
 }
 
@@ -1560,7 +1575,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 1500;
-  background: rgba(3, 7, 13, 0.78);
+  background: rgba(27, 34, 43, 0.78);
   display: grid;
   place-items: center;
   padding: 20px;
@@ -1576,7 +1591,8 @@ button {
   background: var(--bg-light);
   color: var(--ink-dark);
   padding: 36px;
-  border: 1px solid var(--ink-dark);
+  border: 1px solid var(--ink-slate);
+  border-top: 4px solid var(--brand-blue);
   position: relative;
 }
 
@@ -1584,6 +1600,7 @@ button {
   background: var(--bg-dark);
   color: var(--ink-light);
   border-color: var(--rule-dark);
+  border-top: 4px solid var(--brand-blue);
 }
 
 .modal-head {
@@ -1637,6 +1654,7 @@ button {
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+  color: var(--ink-slate);
 }
 
 .form-field input,
@@ -1644,7 +1662,7 @@ button {
 .form-field textarea {
   width: 100%;
   background: var(--bg-white);
-  border: 1px solid rgba(3, 7, 13, 0.25);
+  border: 1px solid rgba(53, 61, 74, 0.25);
   color: var(--ink-dark);
   padding: 13px 14px;
   font-size: 0.95rem;
@@ -1653,8 +1671,8 @@ button {
 .form-field input:focus,
 .form-field select:focus,
 .form-field textarea:focus {
-  outline: 2px solid var(--ink-dark);
-  border-color: var(--ink-dark);
+  outline: 2px solid var(--brand-blue-deep);
+  border-color: var(--brand-blue-deep);
 }
 
 .modal-actions {
@@ -1668,7 +1686,8 @@ button {
 .modal-call-link {
   font-family: var(--font-display);
   font-weight: 700;
-  border-bottom: 1px solid var(--ink-dark);
+  color: var(--brand-blue-deep);
+  border-bottom: 1px solid var(--brand-blue-deep);
 }
 
 .form-feedback {
@@ -1676,6 +1695,7 @@ button {
   font-weight: 600;
   font-size: 0.95rem;
   min-height: 22px;
+  color: var(--ink-dark);
 }
 
 .proj-modal-figure {
@@ -1797,12 +1817,21 @@ button {
 }
 
 @media (max-width: 720px) {
+  section[id],
+  footer[id] {
+    scroll-margin-top: 80px;
+  }
+
   .container {
     width: calc(100% - 32px);
   }
 
   .site-header {
     height: 80px;
+  }
+
+  .brand-logo-img {
+    height: 44px;
   }
 
   .btn-header-outline {
